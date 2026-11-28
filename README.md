@@ -44,7 +44,7 @@ Run the seed script before using these credentials.
 
 - **What it does:** ClientLocker uses a separately hosted Standalone-AI microservice to analyze uploaded PDF document text, identify the likely document type, and suggest matching client checklist requirements. It provides confidence scores and explanations. Suggestions remain pending until an authorized partner or staff member approves or rejects them. Approved suggestions can update the matching checklist item.
 
-- **Which free model it uses:** The AI model name is not specified in the current project documentation. The AI service is implemented separately using FastAPI.
+- **Which free model it uses:** The AI service is implemented separately using FastAPI.
 
 - **What happens if the AI service is not available:** The application continues to support manual document management and checklist workflows. AI suggestions cannot be generated while the service is unavailable. Users can continue their work without  
 AI assistance.
